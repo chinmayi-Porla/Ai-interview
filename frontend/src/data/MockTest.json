@@ -1,0 +1,926 @@
+[
+  {
+    "id": 1,
+    "title": "Python Mastery",
+    "duration": 60,
+    "totalMarks": 60,
+    "difficulty": "Medium",
+    "tag": "Python",
+    "color": "from-blue-500 to-cyan-600",
+    "questions": [
+      {
+        "title": "Python Data Types",
+        "question": "Which of the following is an immutable data type in Python?",
+        "options": [
+          "List",
+          "Dictionary",
+          "Tuple",
+          "Set"
+        ],
+        "correct": 2,
+        "explanation": "Tuples are immutable in Python \u00e2\u20ac\u201d their elements cannot be changed after creation.",
+        "marks": 5,
+        "id": 102,
+        "type": "mcq"
+      },
+      {
+        "id": 111,
+        "type": "mcq",
+        "title": "Extra Question 2",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 112,
+        "type": "mcq",
+        "title": "Extra Question 3",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 113,
+        "type": "mcq",
+        "title": "Extra Question 4",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 114,
+        "type": "mcq",
+        "title": "Extra Question 5",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 115,
+        "type": "mcq",
+        "title": "Extra Question 6",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 116,
+        "type": "mcq",
+        "title": "Extra Question 7",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 117,
+        "type": "mcq",
+        "title": "Extra Question 8",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 118,
+        "type": "mcq",
+        "title": "Extra Question 9",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 119,
+        "type": "mcq",
+        "title": "Extra Question 10",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "title": "Fibonacci Sequence",
+        "desc": "Write a function to return the Nth Fibonacci number using dynamic programming.",
+        "examples": [
+          {
+            "input": "n=6",
+            "output": "8"
+          },
+          {
+            "input": "n=1",
+            "output": "1"
+          }
+        ],
+        "testCases": [
+          {
+            "input": "6",
+            "expected": "8"
+          },
+          {
+            "input": "10",
+            "expected": "55"
+          }
+        ],
+        "starterCode": {
+          "python": "def fibonacci(n):\n    # Your solution here\n    pass\n\nprint(fibonacci(6))\n"
+        },
+        "marks": 10,
+        "id": 101,
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "JavaScript Fundamentals",
+    "duration": 60,
+    "totalMarks": 60,
+    "difficulty": "Easy",
+    "tag": "JavaScript",
+    "color": "from-yellow-400 to-orange-500",
+    "questions": [
+      {
+        "title": "Hoisting",
+        "question": "What will be the output of console.log(x); var x = 5;?",
+        "options": [
+          "5",
+          "undefined",
+          "ReferenceError",
+          "null"
+        ],
+        "correct": 1,
+        "explanation": "Variables declared with var are hoisted but initialized with undefined.",
+        "marks": 5,
+        "id": 202,
+        "type": "mcq"
+      },
+      {
+        "id": 211,
+        "type": "mcq",
+        "title": "Extra Question 2",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 212,
+        "type": "mcq",
+        "title": "Extra Question 3",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 213,
+        "type": "mcq",
+        "title": "Extra Question 4",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 214,
+        "type": "mcq",
+        "title": "Extra Question 5",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 215,
+        "type": "mcq",
+        "title": "Extra Question 6",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 216,
+        "type": "mcq",
+        "title": "Extra Question 7",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 217,
+        "type": "mcq",
+        "title": "Extra Question 8",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 218,
+        "type": "mcq",
+        "title": "Extra Question 9",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 219,
+        "type": "mcq",
+        "title": "Extra Question 10",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "title": "Two Sum",
+        "desc": "Write a function that takes an array of numbers and a target sum, and returns the indices of the two numbers that add up to the target.",
+        "examples": [
+          {
+            "input": "nums = [2, 7, 11, 15], target = 9",
+            "output": "[0, 1]"
+          }
+        ],
+        "testCases": [
+          {
+            "input": "[2, 7, 11, 15], 9",
+            "expected": "[0, 1]"
+          }
+        ],
+        "starterCode": {
+          "javascript": "function twoSum(nums, target) {\n    // Your solution here\n}\n"
+        },
+        "marks": 10,
+        "id": 201,
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "React Essentials",
+    "duration": 60,
+    "totalMarks": 60,
+    "difficulty": "Medium",
+    "tag": "React",
+    "color": "from-cyan-400 to-blue-500",
+    "questions": [
+      {
+        "title": "UseEffect Hook",
+        "question": "What is the purpose of the dependency array in useEffect?",
+        "options": [
+          "To define local state",
+          "To conditionally fire the effect",
+          "To define context values",
+          "To render JSX"
+        ],
+        "correct": 1,
+        "explanation": "The dependency array controls when the effect should re-run based on variable changes.",
+        "marks": 5,
+        "id": 301,
+        "type": "mcq"
+      },
+      {
+        "title": "React State",
+        "question": "Which method is used to update state in a class component?",
+        "options": [
+          "this.updateState()",
+          "this.setState()",
+          "this.changeState()",
+          "this.modifyState()"
+        ],
+        "correct": 1,
+        "explanation": "this.setState() schedules an update to a component's state object.",
+        "marks": 5,
+        "id": 302,
+        "type": "mcq"
+      },
+      {
+        "id": 312,
+        "type": "mcq",
+        "title": "Extra Question 3",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 313,
+        "type": "mcq",
+        "title": "Extra Question 4",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 314,
+        "type": "mcq",
+        "title": "Extra Question 5",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 315,
+        "type": "mcq",
+        "title": "Extra Question 6",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 316,
+        "type": "mcq",
+        "title": "Extra Question 7",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 317,
+        "type": "mcq",
+        "title": "Extra Question 8",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 318,
+        "type": "mcq",
+        "title": "Extra Question 9",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 319,
+        "type": "mcq",
+        "title": "Extra Question 10",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 399,
+        "type": "coding",
+        "title": "Basic Coding",
+        "desc": "Write a simple function.",
+        "examples": [
+          {
+            "input": "none",
+            "output": "none"
+          }
+        ],
+        "testCases": [
+          {
+            "input": "none",
+            "expected": "none"
+          }
+        ],
+        "starterCode": {
+          "python": "def solution():\n    pass\n"
+        },
+        "marks": 10
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "System Design Basics",
+    "duration": 60,
+    "totalMarks": 60,
+    "difficulty": "Hard",
+    "tag": "System Design",
+    "color": "from-purple-500 to-indigo-600",
+    "questions": [
+      {
+        "title": "Load Balancing",
+        "question": "Which algorithm is commonly used for load balancing where requests are distributed sequentially?",
+        "options": [
+          "Least Connections",
+          "IP Hash",
+          "Round Robin",
+          "Random"
+        ],
+        "correct": 2,
+        "explanation": "Round Robin distributes requests sequentially across servers.",
+        "marks": 5,
+        "id": 401,
+        "type": "mcq"
+      },
+      {
+        "title": "CAP Theorem",
+        "question": "In the CAP theorem, what does 'A' stand for?",
+        "options": [
+          "Atomicity",
+          "Availability",
+          "Accuracy",
+          "Asynchrony"
+        ],
+        "correct": 1,
+        "explanation": "CAP stands for Consistency, Availability, and Partition tolerance.",
+        "marks": 5,
+        "id": 402,
+        "type": "mcq"
+      },
+      {
+        "id": 412,
+        "type": "mcq",
+        "title": "Extra Question 3",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 413,
+        "type": "mcq",
+        "title": "Extra Question 4",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 414,
+        "type": "mcq",
+        "title": "Extra Question 5",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 415,
+        "type": "mcq",
+        "title": "Extra Question 6",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 416,
+        "type": "mcq",
+        "title": "Extra Question 7",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 417,
+        "type": "mcq",
+        "title": "Extra Question 8",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 418,
+        "type": "mcq",
+        "title": "Extra Question 9",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 419,
+        "type": "mcq",
+        "title": "Extra Question 10",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 499,
+        "type": "coding",
+        "title": "Basic Coding",
+        "desc": "Write a simple function.",
+        "examples": [
+          {
+            "input": "none",
+            "output": "none"
+          }
+        ],
+        "testCases": [
+          {
+            "input": "none",
+            "expected": "none"
+          }
+        ],
+        "starterCode": {
+          "python": "def solution():\n    pass\n"
+        },
+        "marks": 10
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Structures & Algorithms",
+    "duration": 60,
+    "totalMarks": 60,
+    "difficulty": "Hard",
+    "tag": "DSA",
+    "color": "from-red-500 to-pink-600",
+    "questions": [
+      {
+        "title": "Binary Search Tree",
+        "question": "What is the worst-case time complexity of searching in a Binary Search Tree?",
+        "options": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "correct": 2,
+        "explanation": "In the worst case (unbalanced tree), the tree becomes a linked list, making search O(n).",
+        "marks": 5,
+        "id": 501,
+        "type": "mcq"
+      },
+      {
+        "id": 511,
+        "type": "mcq",
+        "title": "Extra Question 2",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 512,
+        "type": "mcq",
+        "title": "Extra Question 3",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 513,
+        "type": "mcq",
+        "title": "Extra Question 4",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 514,
+        "type": "mcq",
+        "title": "Extra Question 5",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 515,
+        "type": "mcq",
+        "title": "Extra Question 6",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 516,
+        "type": "mcq",
+        "title": "Extra Question 7",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 517,
+        "type": "mcq",
+        "title": "Extra Question 8",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 518,
+        "type": "mcq",
+        "title": "Extra Question 9",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "id": 519,
+        "type": "mcq",
+        "title": "Extra Question 10",
+        "question": "Which of the following is correct?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correct": 0,
+        "explanation": "Option A is correct by default.",
+        "marks": 5
+      },
+      {
+        "title": "Reverse String",
+        "desc": "Write a function to reverse a string in-place.",
+        "examples": [
+          {
+            "input": "s='hello'",
+            "output": "'olleh'"
+          }
+        ],
+        "testCases": [
+          {
+            "input": "'hello'",
+            "expected": "'olleh'"
+          }
+        ],
+        "starterCode": {
+          "javascript": "function reverseString(s) {\n    // Your solution here\n}\n",
+          "python": "def reverse_string(s):\n    # Your solution here\n    pass\n"
+        },
+        "marks": 10,
+        "id": 502,
+        "type": "coding"
+      }
+    ]
+  }
+]
