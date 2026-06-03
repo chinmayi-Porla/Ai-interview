@@ -62,9 +62,9 @@ const PERKS = [
 ]
 
 const TESTIMONIALS = [
-  { name: 'Mamtha.', role: 'Manager @ Panna', text: 'The AI mock interviews gave me the confidence I needed. Landed my dream job after 3 weeks of practice!', rating: 5 },
-  { name: 'Pradeep D.', role: 'Director  @ Mroads', text: 'Resume analyzer found 12 missing keywords I had no idea about. My callback rate doubled!', rating: 5 },
-  { name: 'Mahender K.', role: 'Manager @ Mroads', text: 'The coding assistant is like having a senior engineer beside you 24/7. Incredible AI hints!', rating: 5 },
+  { name: 'Mamtha.', role: 'Manager @ TechCorp', text: 'The AI mock interviews gave me the confidence I needed. Landed my dream job after 3 weeks of practice!', rating: 5 },
+  { name: 'Pradeep D.', role: 'Director @ TechCorp', text: 'Resume analyzer found 12 missing keywords I had no idea about. My callback rate doubled!', rating: 5 },
+  { name: 'Mahender K.', role: 'Manager @ TechCorp', text: 'The coding assistant is like having a senior engineer beside you 24/7. Incredible AI hints!', rating: 5 },
 ]
 
 export const Landing = () => {
@@ -250,12 +250,12 @@ export const Landing = () => {
       <section className="px-4 py-20 bg-gradient-to-b from-transparent via-slate-900/20 to-transparent">
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <motion.div {...fadeUp(0)}>
-            <p className="text-violet-400 text-sm font-semibold mb-3 tracking-widest uppercase">Why AI4?</p>
+            <p className="text-violet-400 text-sm font-semibold mb-3 tracking-widest uppercase">Why AI Prep?</p>
             <h2 className="text-4xl font-black mb-6" style={{ fontFamily: 'Outfit, sans-serif' }}>
               Built for <span className="gradient-text">Serious</span> Candidates
             </h2>
             <p className="text-slate-400 mb-8 leading-relaxed">
-              Stop wasting time on scattered resources. AI4 brings everything into one premium, AI-powered platform.
+              Stop wasting time on scattered resources. Our platform brings everything into one premium, AI-powered platform.
             </p>
             <ul className="space-y-3">
               {PERKS.map((p, i) => (
@@ -375,7 +375,7 @@ export const Landing = () => {
             <h2 className="text-4xl font-black mb-4" style={{ fontFamily: 'Outfit, sans-serif' }}>
               Ready to <span className="gradient-text">Get Hired?</span>
             </h2>
-            <p className="text-slate-400 mb-8">Join 50,000+ candidates who landed their dream jobs with AI4.</p>
+            <p className="text-slate-400 mb-8">Join 50,000+ candidates who landed their dream jobs with us.</p>
             <Link to="/login?signup=true" className="btn-primary text-base px-10 py-3.5 rounded-xl shadow-xl shadow-cyan-900/30">
               Create Free Account <FiArrowRight size={18} />
             </Link>
