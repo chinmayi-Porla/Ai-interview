@@ -62,8 +62,8 @@ const PERKS = [
 ]
 
 const TESTIMONIALS = [
-  { name: 'Mamtha.', role: 'Manager @ Panna', text: 'The AI mock interviews gave me the confidence I needed. Landed my dream job after 3 weeks of practice!', rating: 5 },
-  { name: 'Pradeep D.', role: 'Director @ CV', text: 'Resume analyzer found 12 missing keywords I had no idea about. My callback rate doubled!', rating: 5 },
+  { name: 'Chinmayi.', role: 'Manager @ Panna', text: 'The AI mock interviews gave me the confidence I needed. Landed my dream job after 3 weeks of practice!', rating: 5 },
+  { name: 'VP.K.', role: 'Director @ CV', text: 'Resume analyzer found 12 missing keywords I had no idea about. My callback rate doubled!', rating: 5 },
   { name: 'Mahender K.', role: 'Manager @ CV', text: 'The coding assistant is like having a senior engineer beside you 24/7. Incredible AI hints!', rating: 5 },
 ]
 
