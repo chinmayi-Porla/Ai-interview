@@ -7,11 +7,11 @@ import { FiUser, FiLogOut, FiMenu, FiX, FiMic, FiCode, FiFileText, FiGrid, FiAwa
 import { fetchNotifications } from '../services/api'
 
 const NAV_FEATURES = [
-  { label: 'Mock Interview',  path: '/mock-interview',   icon: <FiMic size={14} />,      color: 'text-cyan-400',    protected: true },
-  { label: 'Coding',         path: '/coding-assistant',  icon: <FiCode size={14} />,     color: 'text-violet-400',  protected: true },
-  { label: 'Mock Tests',     path: '/mock-test',         icon: <FiTarget size={14} />,   color: 'text-amber-400',   protected: true },
-  { label: 'Resume',         path: '/resume-analyzer',   icon: <FiFileText size={14} />, color: 'text-emerald-400', protected: true },
-  { label: 'Leaderboard',    path: '/leaderboard',       icon: <FiAward size={14} />,    color: 'text-pink-400',    protected: false },
+  { label: 'Mock Interview', path: '/mock-interview', icon: <FiMic size={14} />, color: 'text-cyan-400', protected: true },
+  { label: 'Coding', path: '/coding-assistant', icon: <FiCode size={14} />, color: 'text-violet-400', protected: true },
+  { label: 'Mock Tests', path: '/mock-test', icon: <FiTarget size={14} />, color: 'text-amber-400', protected: true },
+  { label: 'Resume', path: '/resume-analyzer', icon: <FiFileText size={14} />, color: 'text-emerald-400', protected: true },
+  { label: 'Leaderboard', path: '/leaderboard', icon: <FiAward size={14} />, color: 'text-pink-400', protected: false },
 ]
 
 export const Navbar = () => {
@@ -19,11 +19,11 @@ export const Navbar = () => {
   const { openModal } = useAuthModal()
   const navigate = useNavigate()
   const location = useLocation()
-  const [mobileOpen, setMobileOpen]   = useState(false)
+  const [mobileOpen, setMobileOpen] = useState(false)
   const [profileOpen, setProfileOpen] = useState(false)
-  const [bellOpen, setBellOpen]       = useState(false)
+  const [bellOpen, setBellOpen] = useState(false)
   const [notifications, setNotifications] = useState([])
-  const [unread, setUnread]           = useState(0)
+  const [unread, setUnread] = useState(0)
 
   const isActive = (path) => location.pathname === path
 
@@ -45,7 +45,7 @@ export const Navbar = () => {
           setNotifications(data)
           setUnread(data.filter(n => !n.read).length)
         })
-        .catch(() => {})
+        .catch(() => { })
     }
   }, [user])
 
@@ -60,14 +60,17 @@ export const Navbar = () => {
             <div className="flex flex-col items-center justify-center -mt-1">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" className="h-5 mb-0.5">
                 <text x="0" y="75" fontFamily="Arial, sans-serif" fontWeight="900" fontSize="80" letterSpacing="-2">
-                  <tspan fill="#00b4d8">m</tspan>
-                  <tspan fill="#ffffff">roads</tspan>
+                  <tspan fill="#00b4d8">C</tspan>
+                  <tspan fill="#ffffff">&</tspan>
+
+                  <tspan fill="#ffffff">V</tspan>
+
                 </text>
               </svg>
               <span className="text-[13px] font-bold text-white tracking-widest uppercase leading-none" style={{ fontFamily: 'Outfit, sans-serif' }}>AI4</span>
             </div>
           </Link>
-          
+
           {/* Back Button - visible on feature pages */}
           {['/mock-interview', '/coding-assistant', '/resume-analyzer', '/mock-test', '/dashboard', '/profile'].includes(location.pathname) && (
             <button onClick={() => navigate(-1)}
