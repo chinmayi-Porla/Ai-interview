@@ -1,5 +1,7 @@
 # AI Career Preparation Platform 🚀
 
+**Live Demo:** [https://ai-interview-prep-cv-venu.netlify.app](https://ai-interview-prep-cv-venu.netlify.app)
+
 Welcome to the **AI Career Preparation Platform**, a full-stack, state-of-the-art web application designed to help job seekers accelerate their career readiness using generative AI. The platform features an AI-powered Mock Interview system (technical, behavioral, and system design), a Resume ATS Scorer & Analyzer, a Coding Sandbox (with a Monaco-based code executor), and a comprehensive Analytics Dashboard.
 
 ---
