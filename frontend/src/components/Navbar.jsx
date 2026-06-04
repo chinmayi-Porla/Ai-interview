@@ -61,10 +61,7 @@ export const Navbar = () => {
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" className="h-5 mb-0.5">
                 <text x="0" y="75" fontFamily="Arial, sans-serif" fontWeight="900" fontSize="80" letterSpacing="-2">
                   <tspan fill="#00b4d8">C</tspan>
-                  <tspan fill="#ffffff">&</tspan>
-
                   <tspan fill="#ffffff">V</tspan>
-
                 </text>
               </svg>
               <span className="text-[13px] font-bold text-white tracking-widest uppercase leading-none" style={{ fontFamily: 'Outfit, sans-serif' }}>AI4</span>
